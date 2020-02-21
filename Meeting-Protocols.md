@@ -1,3 +1,5 @@
 [Protocol Template](files/meeting_protocol_template.docx "TEMPLATE")
 
 [18.02.20](files/18_02_20 "18-02-20")
+
+[21.02.20](files/meeting_21_02_20.pdf "21_02_20")
